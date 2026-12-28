@@ -2,6 +2,10 @@
   "name": "Chinese Card Faces (MiPayCard, Verified)",
   "images": [
     {
+      "name": "招商银行 JCB 初音未来信用卡巧克力横版（自制·非官方）",
+      "url": "https://raw.githubusercontent.com/windhm/monica-card-faces/main/cmb-miku-chocolate-jcb-custom.png"
+    },
+    {
       "name": "中国银行 哔哩哔哩2233联名万事达借记卡（横版高清）",
       "url": "https://cardart.cc/img/cards/4e7AVpsXtx/v1/w1536.webp"
     },

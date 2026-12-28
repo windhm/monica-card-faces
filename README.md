@@ -11,3 +11,7 @@
 ## 高清更新
 
 将 CardFaceDB 中 278 条列表缩略图地址替换为其原图下载 URL（已检查 HTTP 图像响应）；原始卡面分辨率以发布者提供的图片为准。其他原始图源继续保留，不做无依据的 AI 放大或改造。
+
+## 自制卡面
+
+`cmb-miku-chocolate-jcb-custom.png`：应用户要求，以 [CardArt 银联巧克力版横版](https://cardart.cc/c/sgV6QZMowL) 为参考制作的 JCB 标识版本。仅用于数字钱包视觉展示，非官方发行版，不含任何支付信息。
