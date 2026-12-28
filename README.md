@@ -7,3 +7,7 @@
 - 新增国内卡：来自 [AirCard 公开卡面目录](https://aircardios.github.io/cards/index.html) 和 [CardFaceDB](https://cardfacedb.com/)。各卡面及商标权利归其权利人所有；外部图源可能变更或下架。
 
 订阅使用 `monica-card-faces-cn.json` 的 GitHub Raw 网址。仅供卡面展示和个人参考。
+
+## 高清更新
+
+将 CardFaceDB 中 278 条列表缩略图地址替换为其原图下载 URL（已检查 HTTP 图像响应）；原始卡面分辨率以发布者提供的图片为准。其他原始图源继续保留，不做无依据的 AI 放大或改造。
